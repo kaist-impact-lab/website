@@ -15,7 +15,7 @@ const pages = [
   ["Research", "research.html"],
   ["Publications", "publications.html"],
   ["Team", "people.html"],
-  ["Lab Life", "lab-life.html"],
+  ["Gallery", "lab-life.html"],
   ["Teaching & Advising", "teaching.html"],
   ["On Media", "media.html"],
   ["Contact", "contact.html"],
@@ -86,7 +86,7 @@ if (footerTarget) {
           <div class="footer-links">
             <a href="research.html">Research</a>
             <a href="publications.html">Publications</a><a href="people.html">Team</a>
-            <a href="lab-life.html">Lab Life</a>
+            <a href="lab-life.html">Gallery</a>
             <a href="teaching.html">Teaching &amp; Advising</a>
             <a href="media.html">On Media</a><a href="contact.html">Contact</a>
           </div>
